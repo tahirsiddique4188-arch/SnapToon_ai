@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keep class com.SnapToonAI.tahir.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
